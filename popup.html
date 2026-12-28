@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>LinkTrim</title>
+<style>
+body{width:300px;background:#102e26;color:ivory;padding:16px;font:15px system-ui}
+h1{margin:0 0 16px}input,button,textarea{font:inherit;padding:9px;border:0;border-radius:6px}
+textarea{width:100%;box-sizing:border-box;resize:vertical;margin:6px 0}
+button{background:#e5e57c;color:#102e26;font-weight:bold;cursor:pointer}
+output{display:block;font-size:34px;margin:12px 0}
+</style><h1>LinkTrim</h1>
+<label>Original URL<textarea id="source" rows="3"></textarea></label>
+<button id="clean">Remove tracking tags</button>
+<label>Preview<textarea readonly id="result" rows="3"></textarea></label>
+<button id="copy">Copy preview</button><p role="status"></p>
+<script src="popup.js"></script></html>
